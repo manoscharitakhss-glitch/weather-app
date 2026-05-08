@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weather App Pro</title>
+
+  <!-- favicon -->
+  <link rel="icon" href="https://openweathermap.org/img/wn/01d.png">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="card">
+
+  <h1>Weather App 🌦️</h1>
+
+  <input type="text" id="cityInput" placeholder="Enter city">
+  <button onclick="getWeather()">Search</button>
+
+  <!-- loading + spinner μαζί -->
+  <div id="spinner" class="spinner"></div>
+  <p id="loading"></p>
+
+    <h2 id="city"></h2>
+<img id="icon">
+<h1 id="temp"></h1>
+
+    
+   
+
+    
+    <p id="desc"></p>
+    <p id="extra"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
